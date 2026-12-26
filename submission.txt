@@ -1,4 +1,4 @@
-# Menjalankan ETL pipeline
+# Menjalankan ETL pipeline (atur environment variable dulu, lihat README.md)
 python main.py
 
 # Menjalankan unit test dengan coverage

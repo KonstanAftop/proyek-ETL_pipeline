@@ -1,1 +1,15 @@
-dicoding-dbs-b4686538c4c3.json
+# Secrets and credentials
+.env
+*.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Tests and coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Virtual environment
+.venv/
